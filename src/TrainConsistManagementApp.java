@@ -30,7 +30,7 @@ public class TrainConsistManagementApp {
         System.out.println("=====================================\n");
 
         // Create dynamic list to store bogies
-        List<String> trainConsist = new ArrayList<>();;:wq
+        List<String> trainConsist = new ArrayList<>();
 
 
         // Display initial state
@@ -39,5 +39,13 @@ public class TrainConsistManagementApp {
         System.out.println("Current Train Consist : " + trainConsist);
 
         System.out.println("\nSystem ready for operations...");
+
+        trainConsist.add("Sleeper Bogie");
+        trainConsist.add("AC Chair Bogie");
+        trainConsist.add("First Class Boige");
+
+        System.out.println("\nAfter adding passenger bogies:");
+        System.out.println("Total Bogies:" + trainConsist.size());
+        System.out.println("Train Consist:"+ trainConsist);
     }
 }
