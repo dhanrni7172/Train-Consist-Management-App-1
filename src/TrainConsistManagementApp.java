@@ -30,7 +30,8 @@ public class TrainConsistManagementApp {
         System.out.println("=====================================\n");
 
         // Create dynamic list to store bogies
-        List<String> trainConsist = new ArrayList<>();
+        List<String> trainConsist = new ArrayList<>();;:wq
+
 
         // Display initial state
         System.out.println("Train initialized successfully...");
